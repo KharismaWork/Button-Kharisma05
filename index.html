@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sekolah</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff5f5;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            background: #800000;
+            position: fixed;
+            top: 0;
+            left: 0;
+            color: white;
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        .sidebar img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-bottom: 15px;
+        }
+
+        .sidebar a {
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 12px;
+            margin: 8px 15px;
+            background: #990000;
+            border-radius: 6px;
+        }
+
+        .sidebar button {
+            width: 170px;
+            margin: 8px 0;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background-color: white;
+            color: #7b1f1f;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .sidebar button:hover {
+            background-color: #f2dcdc;
+            transform: scale(1.05);
+        }
+
+
+        /* Header */
+        .header {
+            margin-left: 220px;
+            width: calc(100% - 220px);
+            height: 250px;
+            background: url('dubeta.jpg') center/cover no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .header-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            text-shadow: 3px 3px 6px black;
+            white-space: nowrap;
+        }
+
+        /* Isi Halaman */
+        .content {
+            background: white;
+            margin-left: 220px;
+            padding: 20px;
+            margin-top: 15px;
+            margin-top: 8px;
+            
+        }
+         .section {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .active {
+            display: block;
+        }
+        h1 {
+            color: #7b1f1f;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-size: 30px;
+        }
+
+        p,
+        li {
+            line-height: 1;
+            color: #333;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 10px;
+        }
+        
+  
+
+        /* Footer */
+        footer {
+            margin-left: ;
+            width: 100%;
+            position: relative;
+             margin-top: 100%;
+            background: #800000;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+     
+
+    h1 {
+      text-align: center;
+      color: #7b1f1f;
+      margin-bottom: 25px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    thead {
+      background-color: #7b1f1f;
+      color: white;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    th {
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-size: 14px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8eeee; /* warna baris genap */
+    }
+
+    tr:hover {
+      background-color: #f2dcdc; /* efek hover */
+    }
+
+    td {
+      color: #333;
+      font-size: 15px;
+    }
+
+    /* Responsif HP */
+    @media (max-width: 768px) {
+      table {
+        font-size: 13px;
+      }
+      th, td {
+        padding: 10px;
+      }
+    }}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <img src="logo12.png" alt="Logo Sekolah">
+        <button onclick="showSection('profil')">Profil Sekolah</button>
+        <button onclick="showSection('visi')">Visi & Misi</button>
+        <button onclick="showSection('adiwiyata')">Adiwiyata</button>
+        <button onclick="showSection('guru')">Direktori Guru</button>
+    </div>
+
+    <!-- HEADER -->
+    <div class="header">
+       
+        <div class="header-title">
+            SMP Negeri 12 Tangerang
+        </div>
+        
+    </div>
+
+    <!-- CONTENT -->
+<div class="content">
+
+    <div id="profil" class="section active">
+        <h1>Profil Sekolah</h1>
+        <p><strong>Nama Sekolah:</strong> SMPN 12 Kota Tangerang</p>
+        <p><strong>Alamat:</strong> Jl. Moch Toha KM 3,6 Periuk Kota Tangerang</p>
+        <p><strong>Telepon:</strong> 0215536708</p>
+        <p><strong>Email:</strong> smpn12tng@gmail.com</p>
+        <p><strong>Website:</strong> smpn12tangerangkota.sch.id</p>
+        <br>
+        <p><strong>Sejarah Sekolah:</strong></p>
+        <p>Sekolah didirikan pada tahun 1984</p>
+        <br>
+        <p><strong>Fasilitas:</strong></p>
+        <p>- Ruang kelas yang nyaman dan dilengkapi dengan teknologi</p>
+        <p>- Perpustakaan yang lengkap dan modern</p>
+        <p>- Laboratorium sains dan komputer</p>
+        <p>- Lapangan olahraga dan fasilitas olahraga lainnya</p>
+        <br>
+        <p><strong>Program Akademik</strong></p>
+        <p>- Kurikulum yang komprehensif dan berbasis kompetensi</p>
+        <p>- Program ekstrakurikuler yang beragam</p>
+        <br>
+        <P><strong>Prestasi:</strong></P>
+        <p>- Prestasi akademik dan prestasi non akademik banyak diraih</p>
+        <br>
+        <p><strong>Guru dan Staff</strong></p>
+        <p>- Guru yang berkualitas dan berpengalaman</p>
+        <p>- Staf yang ramah dan profesional</p>
+        <br>
+        <p><strong>Kegiatan Ekstrakulikuler:</strong></p>
+        <p>- sebanyak 23 kegiatan ekstrakurikuler
+        </p>
+
+    </div>
+
+    <div id="visi" class="section">
+        <h1>Visi & Misi</h1>
+        <p><strong>Visi:</strong> Terwujudnya Insan Berprestasi, Berkarakter, dan Berwawasan Lingkungan yang Berakhlaqul
+            Karimah.</p>
+        <p><strong>Misi:</strong></p>
+        <ul>
+            <li>Mengembangkan proses pembelajaran yang efektif berbasis kompetensi;</li>
+            <li>Melaksanakan pengembangan pendidik dan tenaga kependidikan yang profesional dan inovatif;</li>
+            <li>Meningkatkan kemampuan peserta didik dalam bidang akademik dan non akademik.</li>
+            <li>Menghasilkan lulusan yang berkualitas, berkepribadian, tangguh dan berdaya saing tinggi.</li>
+            <li>Meningkatkan kepedulian warga sekolah terhadap lingkungan;</li>
+            <li>Melaksanakan pengembangan penghayatan dan pengamalan ajaran agama, etika, moral dan karakter bangsa.</li>
+        </ul>
+    </div>
+
+    <div id="adiwiyata" class="section">
+        <h1>Program Adiwiyata</h1>
+        <p>SMPN 12 Kota Tangerang meraih penghargaan Adiwiyata Nasional.
+            Adiwiyata Nasional adalah penghargaan yang diberikan kepada sekolah-sekolah di Indonesia yang telah menunjukkan
+            komitmen
+            dan upaya berkelanjutan dalam mewujudkan penerapan Gerakan Peduli dan Berbudaya Lingkungan Hidup di Sekolah
+            (PBHLS).
+            Penghargaan ini bertujuan untuk mendorong aksi kolektif sekolah dalam menerapkan perilaku ramah lingkungan
+            secara sadar
+            dan berkelanjutan.</p>
+        <br>
+        <p><strong>Tujuan Adiwiyata Nasional:</strong></p>
+        <ul>
+            <li>Menumbuhkan kesadaran lingkungan dan menciptakan kondisi optimal bagi pembelajaran di sekolah.</li>
+            <li>Mengembangkan sikap cinta dan pelestarian lingkungan.</li>
+            <li>Meningkatkan pemahaman dan kepedulian terhadap isu lingkungan</li>
+            <li>Mengajarkan disiplin, tanggung jawab, dan kerjasama</li>
+        </ul>
+        <br>
+        <p><strong>Manfaat Adiwiyata Nasional:</strong></p>
+        <ul>
+            <li>Menciptakan lingkungan sekolah yang sehat dan mendukung kesehatan</li>
+            <li>Meningkatkan penggunaan sumber daya secara efisien</li>
+            <li>Memperbaiki reputasi dan daya tarik sekolah</li>
+            <li>Mendorong ide-ide baru dan solusi kreatif</li>
+        </ul>
+        <br>
+        <p><strong>Penghargaan Adiwiyata Nasional 2024:</strong></p>
+        <ul>
+            <li>Diberikan kepada 512 sekolah dari 31 provinsi di seluruh Indonesia</li>
+            <li>Diserahkan langsung oleh Wakil Menteri Lingkungan Hidup dan Kehutanan, Alue Dohong</li>
+            <li>Penghargaan ini menunjukkan bahwa gerakan PBLHS semakin meluas dan mendapat dukungan dari berbagai pihak
+            </li>
+        </ul>
+        <br>
+        <p><strong>Kriteria Sekolah Adiwitaya</strong></p>
+        <ul>
+            <li>Memiliki 6 aspek perilaku ramah lingkungan hidup, yaitu¹:</li>
+            <li>Menjaga Kebersihan dan Fungsi Sanitasi</li>
+            <li>Kelola Sampah dengan Bijak</li>
+            <li>Tanam dan Rawat Pohon</li>
+            <li>Hemat Air untuk Masa Depan</li>
+            <li>Lestarikan Energi</li>
+            <li>Ciptakan Inovasi Ramah Lingkungan</li>
+        </ul>
+    </div>
+
+    <div id="guru" class="section">
+        <h1>Direktori Guru SMPN 12 Tangerang</h1>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Lengkap</th>
+                    <th>NIK</th>
+                    <th>Jenis GTK</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Dra. Hj. JUANINGSIH</td>
+                    <td>36031268087000011</td>
+                    <td>Guru IPA Biologi</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Drs. NANANG MOHAMMAD NOOR</td>
+                    <td>3603302212670001</td>
+                    <td>Guru Pendidikan Jasmani</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Hj. RANU WINDRATI, M.Pd</td>
+                    <td>3671085007690006</td>
+                    <td>Guru IPA Fisika</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>RITA TRISYATIN, S.Pd</td>
+                    <td>3671086710690001</td>
+                    <td>Guru Seni Budaya</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>TATI MULYATI, S.Pd</td>
+                    <td>3671084106660004</td>
+                    <td>Guru Bahasa Indonesia</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>ZAINUR BAITI, S.Ag., M.Pd</td>
+                    <td>3603124606780007</td>
+                    <td>Guru Pendidikan Agama Islam</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+
+   
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 - SMP Negeri Contoh Tangerang | All Rights Reserved.
+    </footer>
+<script>
+    function showSection(id) {
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+</script>
+</body>
+</html>
